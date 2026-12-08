@@ -5,31 +5,17 @@ title: Accueil
 permalink: /
 ---
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
->
-> Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
-> les pages selon les besoins de votre projet.
->
-> Les guides pour prendre en main ce template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
 
-# Nom du projet
+# Le SCAR-tiste
 
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
-
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+Nous développons notre projet pour créer un robot qui peut dessiner une image donnée.  
+Le SCAR-tiste est une machine qui est, à travers notre github donnant l'évolution du projet et toutes ses étapes, résolument accessible à tous, si tant est qu'ils ont les matériaux et outils nécessaires à sa création.  
+Ainsi, à travers notre création, chacun pourra dessiner sur une feuille n'importe quelle image.
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Notre projet sur Onshape](https://cad.onshape.com/documents/463cb01aec177786835286e8/w/785ec4c74d277fce5d8c9afb/e/554b0cd59b04e4141c8f7f2f){: .btn .fs-5 .mb-4 .mb-md-0 }
 
-{: .a_modifier }
-> Remplacez le lien du bouton « Onshape » par le lien de partage de votre document.
-> Le bouton « repo GitHub » utilise l'adresse renseignée dans `docs/_config.yml`.
+
 
 ## Le projet en 3D
 
