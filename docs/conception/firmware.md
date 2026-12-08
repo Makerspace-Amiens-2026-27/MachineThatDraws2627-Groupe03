@@ -18,14 +18,13 @@ nav_order: 3
 ## Architecture du code
 
 {: .a_modifier }
-> Fonctionnement général : boucle principale, machine à états, interruptions.
-> Un schéma (diagramme d'états, organigramme) aide beaucoup.
+>Le programme du projet permet de gérer le fonctionnement général du système. Il récupère les informations provenant des capteurs, traite les données et commande les différents composants selon les besoins du projet.
+Le programme fonctionne en boucle afin de vérifier régulièrement les informations et d'effectuer les actions nécessaires
 
 ## Environnement
 
 {: .a_modifier }
-> Carte cible, framework (Arduino, ESP-IDF…), bibliothèques principales et leur rôle.
-> Le projet se développe avec VSCode et PlatformIO : la procédure pour compiler
-> et téléverser est dans le README du dossier firmware.
-
+> Le développement du programme est réalisé sur ordinateur à l'aide du logiciel Visual Studio Code (VSCode) et de l'extension PlatformIO.
+Le code est destiné à être téléversé sur une carte électronique qui permet de contrôler les différents composants du projet.
+Les bibliothèques nécessaires sont utilisées pour faciliter la communication avec les capteurs et les actionneurs.
 [📁 Code du firmware]({{ site.gh_edit_repository }}/tree/main/project/firmware){: .btn }
