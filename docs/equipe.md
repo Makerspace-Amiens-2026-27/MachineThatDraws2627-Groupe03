@@ -6,48 +6,35 @@ title: Équipe et rôles
 
 # Équipe et rôles
 
-{: .a_supprimer }
-> Présentez l'équipe et la répartition des rôles, décidée **dès le début** du projet.
-> Un rôle ne veut pas dire « seul autorisé à toucher à ça » : le responsable
-> s'assure que sa partie avance, le backup peut prendre le relais en cas d'absence.
-> Voir [Constituer et organiser son équipe](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/concepts/constituer-organiser-equipe/).
+
 
 ## Membres
 
-{: .a_modifier }
-> Une ligne par membre. Le compte GitHub permet de relier chacun à ses contributions.
 
 | Membre | Formation | Compte GitHub |
 |---|---|---|
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
-| Prénom Nom | … | [@pseudo](https://github.com/pseudo) |
+| Samuel DELCROIX | 2e année de prépa intégrée à Unilasalle Amiens | [@Bomb-07](https://github.com/Bomb-07) |
+| Khenzo BOISNE-NOC-LONY | 2e année de prépa intégrée à Unilasalle Amiens | [@Ashuraleague0](https://github.com/Ashuraleague0) |
+| Simon BACQUET-LEROUX | 2e année de prépa intégrée à Unilasalle Amiens | [@Pastices](https://github.com/Pastices) |
+| Sevra MVINZOU | 2e année de prépa intégrée à Unilasalle Amiens | [@Sevra1](https://github.com/Sevra1) |
+| Ines YAHI | 2e année de prépa intégrée à Unilasalle Amiens | [@inesyahi58](https://github.com/inesyahi58) |
 
 ## Rôles
 
-{: .a_modifier }
-> Un responsable **et** un backup par rôle. Supprimez les rôles qui ne concernent
-> pas votre projet, ajoutez ceux qui manquent.
->
-> Les rôles peuvent aussi se répartir **par sous-ensemble** plutôt que par domaine
-> (par exemple « Pince », « Châssis », « Carte capteurs »), en reprenant le découpage
-> de la page **Conception**. Chaque responsable suit alors son sous-ensemble dans
-> toutes ses dimensions : mécanique, électronique et code.
-
 | Rôle | Responsable | Backup | Ce qu'il couvre |
 |---|---|---|---|
-| Mécanique / CAO | … | … | Conception, impression, assemblage |
-| Électronique | … | … | Schéma, câblage, PCB |
-| Logiciel / firmware | … | … | Code embarqué, tests logiciels |
-| Coordination documentation | … | … | Cohérence du site, structure, relecture finale |
-| Coordination / planning | … | … | Suivi des délais, animation des réunions |
+| Mécanique / CAO | Simon | Sevra | Conception, impression, assemblage |
+| Électronique | Khenzo | / | Schéma, câblage, PCB |
+| Logiciel / firmware | Samuel | Ines | Code embarqué, tests logiciels |
+
 
 ## Fonctionnement
 
-{: .a_modifier }
-> Quand vous réunissez-vous ? Comment communiquez-vous (messagerie, issues GitHub) ?
-> Comment tranchez-vous un désaccord technique (vote, décision du responsable de la
-> partie concernée, arbitrage par l'encadrant) ?
+Nous travaillons ensemble principalement lors des séances de travail organisées par notre école, et parfois en dehors de ces cours pendant nos heures de permanences.  
+Pour communiquer, nous utilisons un groupe Whatsapp afin de discusser et transmettre les images de notre travail qui pourraient être autrement effacées (par exemple, des schémas, des diagrammes, des délibérations...).  
+Lors d'un désaccord technique, nous étudions les solutions proposées pour voir s'il y en a une qui pourrait être préférable à l'autre. Si cela n'est pas possible, les responsables de la partie concernée expliquent chacun leur vision au reste du groupe, qui tranche et décide de la marche à suivre.  
 
+<!--
 ### Suivi des tâches (optionnel)
 
 {: .a_modifier }
@@ -58,3 +45,4 @@ title: Équipe et rôles
 > Voir [Gérer son projet avec GitHub : Issues et Projects](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/tutorials/gerer-projet-github/).
 
 [📋 Tableau de suivi du projet]({{ site.gh_edit_repository }}/projects){: .btn }
+-->
